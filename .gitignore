@@ -1,0 +1,25 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# Local configuration
+.env
+.env.*
+secrets.txt
+
+# Input and generated files
+*.xlsx
+*.xls
+*.pdf
+qr_temp_*.png
+
+# Allow safe demonstration data
+!examples/demo.xlsx
