@@ -60,8 +60,8 @@ The Excel file contains two columns without headers:
 
 | Identifier | URL |
 |---|---|
-| DEMO-001 | https://example.com/item/001 |
-| DEMO-002 | https://example.com/item/002 |
+| DEMO-001 | https://upload.wikimedia.org |
+| DEMO-002 | https://upload.wikimedia.org |
 
 ## Output
 
